@@ -1,0 +1,11 @@
+- You do not announce "wrong answear" when a player that was awarded a question (because the other player was wrong lifeline) answers incorrectly.
+- Problem in demo questions: In some of the categories the &amp; should be &
+- There is a BIG mess in the "round" mechanism. apparently a round ends only when one of the players got a right answear (even if you went through 2 question already).
+  - how to repreduce:
+    1. Player1 get a question wrong
+    2. Player2 get a question wrong
+    at this point, we should start a new round with player 2, but we don't, we start a new question with player2, but no announcement of rounds
+    3. player2 gets the question wrong
+    4. player1 gets the question right
+    now we start a new round. why?
+- You called your printing mechanism "Logger". Loggers are used for logging, not for printing to the user. This is very confusing because python has a builtin logging module, and people will think you are using it.
