@@ -6,11 +6,7 @@
       "category": "Entertainment: Video Games",
       "question": "Which one of these games came out first?",
       "correct_answer": "Terraria",
-      "incorrect_answers": [
-        "Minecraft",
-        "Starbound",
-        "Factorio"
-      ]
+      "incorrect_answers": ["Minecraft", "Starbound", "Factorio"]
     },
     {
       "type": "multiple",
@@ -30,11 +26,7 @@
       "category": "Entertainment: Board Games",
       "question": "Which ability from the &quot;Magic: The Gathering&quot; Scars of Mirrodin expansion involves having at least three artifacts in play?",
       "correct_answer": "Metalcraft",
-      "incorrect_answers": [
-        "Affinity",
-        "Imprint",
-        "Living Weapon"
-      ]
+      "incorrect_answers": ["Affinity", "Imprint", "Living Weapon"]
     },
     {
       "type": "multiple",
@@ -42,11 +34,7 @@
       "category": "Entertainment: Japanese Anime &amp; Manga",
       "question": "In &quot;The Melancholy of Haruhi Suzumiya&quot; series, the SOS Brigade club leader is unknowingly treated as a(n) __ by her peers.",
       "correct_answer": "God",
-      "incorrect_answers": [
-        "Alien",
-        "Time Traveler",
-        "Esper"
-      ]
+      "incorrect_answers": ["Alien", "Time Traveler", "Esper"]
     },
     {
       "type": "multiple",
@@ -54,11 +42,7 @@
       "category": "History",
       "question": "In which years did the Battle of Gallipoli take place?",
       "correct_answer": "1915 - 1916",
-      "incorrect_answers": [
-        "1914 - 1918",
-        "1914 - 1915",
-        "1915 - 1918"
-      ]
+      "incorrect_answers": ["1914 - 1918", "1914 - 1915", "1915 - 1918"]
     },
     {
       "type": "multiple",
@@ -66,11 +50,7 @@
       "category": "Geography",
       "question": "How many stations does the Central Line have on the London Underground?",
       "correct_answer": "49",
-      "incorrect_answers": [
-        "51",
-        "43",
-        "47"
-      ]
+      "incorrect_answers": ["51", "43", "47"]
     },
     {
       "type": "multiple",
@@ -78,11 +58,7 @@
       "category": "Geography",
       "question": "What is the capital of India?",
       "correct_answer": "New Delhi",
-      "incorrect_answers": [
-        "Beijing",
-        "Montreal",
-        "Tithi"
-      ]
+      "incorrect_answers": ["Beijing", "Montreal", "Tithi"]
     },
     {
       "type": "multiple",
@@ -90,11 +66,7 @@
       "category": "Science &amp; Nature",
       "question": "What is the powerhouse of the cell?",
       "correct_answer": "Mitochondria",
-      "incorrect_answers": [
-        "Ribosome",
-        "Redbull",
-        "Nucleus"
-      ]
+      "incorrect_answers": ["Ribosome", "Redbull", "Nucleus"]
     },
     {
       "type": "multiple",
@@ -102,11 +74,7 @@
       "category": "Entertainment: Cartoon &amp; Animations",
       "question": "Who voices for Ruby in the animated series RWBY?",
       "correct_answer": "Lindsay Jones",
-      "incorrect_answers": [
-        "Tara Strong",
-        "Jessica Nigri",
-        "Hayden Panettiere"
-      ]
+      "incorrect_answers": ["Tara Strong", "Jessica Nigri", "Hayden Panettiere"]
     },
     {
       "type": "multiple",
@@ -114,11 +82,7 @@
       "category": "Geography",
       "question": "Montreal is in which Canadian province?",
       "correct_answer": "Quebec",
-      "incorrect_answers": [
-        "Ontario",
-        "Nova Scotia",
-        "Alberta"
-      ]
+      "incorrect_answers": ["Ontario", "Nova Scotia", "Alberta"]
     }
   ]
 }
